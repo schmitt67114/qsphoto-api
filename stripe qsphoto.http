@@ -1,0 +1,6 @@
+@stripe_qsphoto_HostAddress = http://localhost:5062
+
+GET {{stripe_qsphoto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
